@@ -36,16 +36,6 @@ Then add it from:
 Settings -> Devices & services -> Add integration -> Sharp Air Purifier MQTT
 ```
 
-## Publishing Checklist
-
-Before sharing the repository:
-
-1. Replace `OWNER` in `custom_components/sharp_air_purifier_mqtt/manifest.json`
-   with the real GitHub owner or organization.
-2. Push this directory as its own GitHub repository.
-3. Create a release tag, for example `v0.1.0`.
-4. Ask testers to add the repository URL in HACS as category `Integration`.
-
 ## Manual Install
 
 Copy:
