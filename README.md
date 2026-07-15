@@ -1,11 +1,13 @@
 # Sharp Air Purifier MQTT
 
-Home Assistant custom integration for Sharp air purifiers exposed by
-`echonetlite2mqtt`.
+Home Assistant integration for Sharp air purifiers that directly controls the
+device using the local ECHONET Lite protocol through
+[`echonetlite2mqtt`](https://github.com/banban525/echonetlite2mqtt).
 
-This integration uses Home Assistant's built-in MQTT integration. Configure the
-MQTT broker in Home Assistant first, then add this integration with your
-`echonetlite2mqtt` device ID.
+It does not use or require the Sharp COCORO Air API, cloud credentials, or
+cloud polling. The integration uses Home Assistant's built-in MQTT
+integration, so configure the MQTT broker in Home Assistant first, then add
+this integration with your `echonetlite2mqtt` device ID.
 
 ## Requirements
 
