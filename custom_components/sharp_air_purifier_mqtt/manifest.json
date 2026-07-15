@@ -1,0 +1,13 @@
+{
+  "domain": "sharp_air_purifier_mqtt",
+  "name": "Sharp Air Purifier MQTT",
+  "after_dependencies": ["mqtt"],
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["mqtt"],
+  "documentation": "https://github.com/andylee830914/home-assistant-sharp-air-purifier-mqtt",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}

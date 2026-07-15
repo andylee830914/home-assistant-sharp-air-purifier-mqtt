@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sharp Air Purifier MQTT",
+        "description": "Connect a Sharp air purifier exposed by echonetlite2mqtt through Home Assistant's MQTT integration.",
+        "data": {
+          "name": "Integration name",
+          "device_id": "echonetlite2mqtt device ID",
+          "topic_prefix": "Topic prefix",
+          "accessory_name": "Device name",
+          "enable_humidity_sensor": "Create humidity sensor",
+          "enable_temperature_sensor": "Create temperature sensor",
+          "enable_air_quality_sensor": "Create air quality sensors",
+          "enable_humidifier": "Create humidifier control",
+          "refresh_interval_seconds": "Sensor refresh interval"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This device is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Sharp Air Purifier MQTT options",
+        "description": "Change the polling interval and optional entities. Home Assistant reloads the integration after saving.",
+        "data": {
+          "enable_humidity_sensor": "Create humidity sensor",
+          "enable_temperature_sensor": "Create temperature sensor",
+          "enable_air_quality_sensor": "Create air quality sensors",
+          "enable_humidifier": "Create humidifier control",
+          "refresh_interval_seconds": "Sensor refresh interval"
+        }
+      }
+    }
+  }
+}
