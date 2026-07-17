@@ -1,6 +1,6 @@
 {
   "name": "Sharp Air Purifier MQTT",
   "render_readme": true,
-  "domains": ["fan", "humidifier", "sensor"],
+  "domains": ["binary_sensor", "fan", "humidifier", "sensor"],
   "homeassistant": "2024.6.0"
 }
