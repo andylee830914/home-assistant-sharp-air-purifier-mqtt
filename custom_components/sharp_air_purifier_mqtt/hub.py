@@ -333,7 +333,8 @@ class SharpAirPurifierMqttHub:
     @callback
     def _handle_refresh_interval(self, now: Any) -> None:
         """Schedule a periodic refresh."""
-        self.hass.async_create_task(self._publish(f"{self.topics.unknown_f1_state}/request", ""))
+        for topic in (self.topics.unknown_f1_state, self.topics.unknown_f2_state):
+            self.hass.async_create_task(self._publish(f"{topic}/request", ""))
 
     async def async_set_power(self, on: bool) -> None:
         """Turn the air purifier on or off."""

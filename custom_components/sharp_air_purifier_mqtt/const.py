@@ -6,7 +6,7 @@ from homeassistant.const import Platform
 
 DOMAIN = "sharp_air_purifier_mqtt"
 
-PLATFORMS = [Platform.FAN, Platform.HUMIDIFIER, Platform.SENSOR]
+PLATFORMS = [Platform.BINARY_SENSOR, Platform.FAN, Platform.HUMIDIFIER, Platform.SENSOR]
 
 CONF_ACCESSORY_NAME = "accessory_name"
 CONF_DEVICE_ID = "device_id"
